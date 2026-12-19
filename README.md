@@ -35,29 +35,6 @@ Mise_and_Match/
 
 ---
 
-## Running Locally with XAMPP on Windows
-
-1. **Place the files in `htdocs`:**
-   Keep the project at `C:\xampp\htdocs\Mise_and_Match` with backend files in `src\`, styles at `static\css\styles.css`, and scripts at `static\js\app.js`.
-
-2. **Start Apache:**
-   Open the **XAMPP Control Panel** and start **Apache**.
-
-3. **Check PHP syntax (optional):**
-   ```powershell
-   C:\xampp\php\php.exe -l "C:\xampp\htdocs\Mise_and_Match\index.php"
-   C:\xampp\php\php.exe -l "C:\xampp\htdocs\Mise_and_Match\api.php"
-   C:\xampp\php\php.exe -l "C:\xampp\htdocs\Mise_and_Match\src\Database.php"
-   C:\xampp\php\php.exe -l "C:\xampp\htdocs\Mise_and_Match\src\SeedData.php"
-   C:\xampp\php\php.exe -l "C:\xampp\htdocs\Mise_and_Match\src\Recommender.php"
-   C:\xampp\php\php.exe -l "C:\xampp\htdocs\Mise_and_Match\src\ApiHandler.php"
-   ```
-
-4. **Open in your browser:**
-   Navigate to `http://localhost/Mise_and_Match/` and press **Ctrl + F5** to reload fresh assets.
-
----
-
 ## Troubleshooting
 
 * **Missing files (`Test-Path` returns `False`):** Confirm `Database.php`, `SeedData.php`, `Recommender.php`, and `ApiHandler.php` are inside `C:\xampp\htdocs\Mise_and_Match\src\`, and `styles.css` / `app.js` are in their respective `static\css` and `static\js` folders.
